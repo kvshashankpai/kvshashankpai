@@ -4,7 +4,7 @@
 
 ### AI/ML • Computer Vision • NLP • Data Science • Software Engineering
 
-Building intelligent, data-driven systems — from **deep learning models and optimization pipelines** to **document intelligence, computer vision, distributed systems, and full-stack applications**.
+Building practical, intelligent systems — from **deep learning and model optimization** to **computer vision, agentic applications, and distributed data platforms**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kvshashankpai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kvshashankpai)
@@ -15,15 +15,18 @@ Building intelligent, data-driven systems — from **deep learning models and op
 
 ## 🧠 About Me
 
-I'm a **B.Tech student in Artificial Intelligence and Data Science at IIIT Bangalore**, interested in building practical systems at the intersection of **AI, machine learning, software engineering, and data**.
+I'm a **B.Tech student in Artificial Intelligence and Data Science at IIIT Bangalore**, interested in building useful products at the intersection of **AI, machine learning, software engineering, and data systems**.
 
-My work spans **computer vision, NLP, model optimization, document intelligence, distributed data systems, and application development**. I enjoy taking a problem from data and experimentation through to a usable system.
+My work spans **computer vision, NLP, efficient deep learning, model optimization, and distributed data processing**. I enjoy taking a problem from experimentation and implementation through to a system that people can use.
 
-I am especially interested in **efficient AI, multimodal/document intelligence, computer vision, NLP, and intelligent applications**.
+I'm particularly interested in **AI-powered products, intelligent agents, computer vision, NLP, and efficient machine learning**.
 
 ---
 
 ## 💼 Experience
+
+### 🚀 Incoming Product Intern — Adobe
+**Summer 2027**
 
 ### 🔬 Summer Research Intern — Multi-Objective Optimization Lab, IIITB
 **May 2026 – Jul 2026**
@@ -41,14 +44,16 @@ I am especially interested in **efficient AI, multimodal/document intelligence, 
 
 ---
 
-# 🛠️ Technical Stack
+## 🛠️ Technical Stack
 
 ### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
 
 ### Machine Learning & Data
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
@@ -67,10 +72,9 @@ I am especially interested in **efficient AI, multimodal/document intelligence, 
 
 ### Computer Vision
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111111?style=flat)
+![YOLO](https://img.shields.io/badge/YOLO-111111?style=flat)
 ![DeepSORT](https://img.shields.io/badge/DeepSORT-333333?style=flat)
 ![ArcFace](https://img.shields.io/badge/ArcFace-333333?style=flat)
-![DeepFace](https://img.shields.io/badge/DeepFace-333333?style=flat)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-3C82F6?style=flat)
 
 ### Web / Software Engineering
@@ -78,17 +82,17 @@ I am especially interested in **efficient AI, multimodal/document intelligence, 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-### Databases / Platforms / Tools
+### Databases / Distributed Systems / Tools
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black)
+![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=flat)
+![Apache Pig](https://img.shields.io/badge/Apache%20Pig-FF6600?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Apache Pig](https://img.shields.io/badge/Apache%20Pig-FF6600?style=flat)
 
 ### Visualization
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white)
@@ -99,16 +103,66 @@ I am especially interested in **efficient AI, multimodal/document intelligence, 
 
 # 🚀 Featured Projects
 
-## 🚦 [Traffic Violation Detection System](https://github.com/kvshashankpai/Traffic_Violation)
+## 🤖 [Brand AI-Readiness Audit](https://github.com/aithal007/ai_readness)
 
-Real-time computer-vision pipeline for detecting **six traffic-violation categories** using YOLO-based models, depth estimation, rider-vehicle association, and Indian-format automatic license-plate recognition.
+Co-developed as part of **PSTrio** for the Adobe University Hackathon. An AI-powered website auditing platform that uses modular agent skills to assess how effectively websites support AI discovery and visitor engagement.
 
 **Highlights**
-- YOLOv8s + Depth Anything V2 + YOLOv11
+- Eight modular agent skills covering six audit dimensions
+- Evidence-backed findings with prioritized **Now / Next / Later** recommendations
+- 119 offline behavioural tests
+- Local web interface and a live project showcase
+
+*Collaborative project; repository maintained under a teammate's GitHub account.*
+
+---
+
+## 🛰️ [NASA Web Server Log Analytics — NoSQL Final Project](https://github.com/kvshashankpai/NoSQL-Final-Project)
+
+A comparative ETL and reporting platform built around **3.46M+ NASA HTTP server log records** from July and August 1995. The project runs a common analytics workload across Hadoop MapReduce, Apache Pig, Hive, and MongoDB.
+
+**Highlights**
+- Implemented the Hadoop MapReduce processing pipeline within the multi-engine framework
+- Shared Python controller for parsing, batching, execution, and result handling
+- PostgreSQL-backed reporting with a Streamlit dashboard
+- Analytics for daily traffic, most-requested resources, and hourly error patterns
+
+---
+
+## ⚙️ [ShuffleNetV2 Multi-Objective Optimization](https://github.com/kvshashankpai/ShuffleNet_Tuning)
+
+A model-tuning workflow that explores the trade-offs between **classification accuracy, inference latency, and energy-related cost** when optimizing ShuffleNetV2 for resource-constrained execution.
+
+**Highlights**
+- Multi-objective hyperparameter optimization using Optuna's MOTPE sampler
+- Pareto-front analysis to compare competing model configurations
+- CPU-focused experiments on MedMNIST PathMNIST
+- INT8 post-training quantization experiments
+
+---
+
+## 🚦 [Traffic Violation Detection System](https://github.com/kvshashankpai/Traffic_Violation)
+
+A computer-vision pipeline for detecting **six traffic-violation categories** using YOLO-based models, depth estimation, rider–vehicle association, and Indian-format automatic number-plate recognition.
+
+**Highlights**
+- YOLOv8s, Depth Anything V2, and YOLOv11
 - Depth- and IoU-guided rider-to-vehicle association
-- FSRCNN ×3 super-resolution + CLAHE
+- FSRCNN ×3 super-resolution and CLAHE
 - PaddleOCR / PP-OCRv5 with position-aware correction
-- ~0.4s frame inference reported in the project work
+
+---
+
+## 👁️ [EyeExplore](https://github.com/kvshashankpai/EyeExplore)
+
+Interactive eye-tracking analytics platform for exploring gaze data through visual analytics and custom dataset workflows.
+
+**Highlights**
+- Multiple visualization modes and scanpath analysis
+- Built-in datasets and custom data uploads
+- Dataset-conversion workflows
+
+**Stack:** Python · Dash · Plotly
 
 ---
 
@@ -117,83 +171,47 @@ Real-time computer-vision pipeline for detecting **six traffic-violation categor
 A **59.4M-parameter Transformer encoder-decoder implemented from scratch in PyTorch** for English-to-Hindi translation.
 
 **Highlights**
-- 6 encoder + 6 decoder layers
-- 8 attention heads
-- d_model = 512
+- Six encoder and six decoder layers with eight attention heads
 - Custom 10K-vocabulary BPE tokenizers
-- 100,000 IIT Bombay corpus sentence pairs
-- Label-smoothed cross-entropy + Adam
-- Baseline BLEU: 3.12
-
----
-
-## 📄 [Document Intelligence System](https://github.com/kvshashankpai/pdf-intelligence)
-
-Cross-document intelligence system for searching, comparing, and extracting insights from collections of PDFs.
-
-**Highlights**
-- Semantic search across 25–30 PDFs
-- Heading classification with Random Forest
-- SentenceTransformer embeddings
-- MMR-based relevance/diversity ranking
-- Contradiction detection
-- Persona-driven retrieval
-- Gemini 2.5 Flash grounded generation
-- 88% relevance accuracy with sub-10-second response time
-
----
-
-## 👁️ [EyeExplore](https://github.com/kvshashankpai/EyeExplore)
-
-Interactive eye-tracking analytics platform for exploring gaze data through rich visual analytics and custom dataset workflows.
-
-**Stack:** Python · Dash · Plotly · YOLOv8 · SAM
-
-The dashboard supports multiple visualization modes, built-in datasets, custom uploads, scanpath analysis, and dataset-conversion workflows.
+- Trained using 100,000 IIT Bombay corpus sentence pairs
+- Label-smoothed cross-entropy and Adam optimizer
 
 ---
 
 ## 🔄 [Cross-Platform Synchronization Engine](https://github.com/kvshashankpai/Cross-Platform-Merging)
 
-Distributed data synchronization system connecting **MySQL, Apache Pig, and MongoDB** through a unified operation handler.
+A distributed data synchronization system connecting **MySQL, Apache Pig, and MongoDB** through a unified operation handler.
 
 **Highlights**
 - Unified JSON-based GET / SET / MERGE operations
 - Six directional merge-tracking pointer pairs
 - Conflict-aware synchronization using composite-key hashing
-- Incremental log processing
-- Eventual-consistency state tracking
-
----
-
-## 📦 [Subscription Management System](https://github.com/kvshashankpai/odoo-sub)
-
-Enterprise-style subscription and billing management system covering recurring workflows, pricing, taxation, renewals, cancellations, and role-based dashboards.
-
-🏆 **Top 100 at Odoo × SNS Hackathon '26** among 3,000+ teams.
+- Incremental log processing and eventual-consistency state tracking
 
 ---
 
 # 🔬 Research & Applied AI
 
 ### ⚙️ Efficient Deep Learning
-Worked on **ShuffleNetV2 optimization**, hyperparameter search with Optuna, and INT8 post-training quantization for resource-constrained deployment.
+Exploring **model optimization, multi-objective hyperparameter search, and quantization** to improve model performance under compute and deployment constraints.
 
 ### 🛰️ Satellite / Remote-Sensing AI
-Currently exploring deep-learning workflows for **Sentinel-2 satellite imagery, remote sensing, and super-resolution mapping**.
+Working with **Sentinel-2 satellite imagery, remote sensing, and super-resolution mapping** workflows.
 
 ### 🤖 Intelligent Applications
-Additional work includes chatbots, sentiment analysis, agricultural analytics, image understanding, and AI-assisted applications.
+Interested in agentic systems and practical AI applications that connect model capabilities with usable software experiences.
 
 ---
 
 # 🏆 Achievements
 
+- 🏆 **Top 50 — Adobe University Hackathon 2026**
+- 🇮🇳 **National Semi-Finalist — Flipkart GRiD 8.0 (2026)**
 - 🥇 **1st Place — Code & Conquer, IISc Bangalore**
 - 🇮🇳 **National Finalist — IRIS HackWise, IIM Indore**
 - 🏆 **Top 100 — Odoo × SNS Hackathon '26**
+- 📚 **Dean's Merit List — IIIT Bangalore**
 - 🇫🇷 **International Exchange Student — Aivancity Paris**
-- 🔬 **Summer Research Intern — Multi-Objective Optimization Lab, IIIT Bangalore**
 
 ---
 
@@ -207,7 +225,7 @@ B.Tech in Artificial Intelligence and Data Science
 
 # 📚 Core Interests
 
-**Artificial Intelligence** · **Machine Learning** · **Computer Vision** · **NLP** · **Model Optimization** · **Data Science** · **Distributed Systems** · **Intelligent Applications**
+**Artificial Intelligence** · **Machine Learning** · **Computer Vision** · **NLP** · **Model Optimization** · **Data Science** · **Distributed Systems** · **AI-Powered Products**
 
 ---
 
@@ -216,9 +234,8 @@ B.Tech in Artificial Intelligence and Data Science
 🛰️ Geospatial & Satellite AI  
 🧠 Efficient Deep Learning  
 👁️ Advanced Computer Vision  
-📄 Document Intelligence & RAG  
 🤖 Intelligent Agents  
-✨ Generative AI  
+✨ Generative AI
 
 ---
 
@@ -236,7 +253,7 @@ B.Tech in Artificial Intelligence and Data Science
 
 # 🤝 Let's Connect
 
-Interested in **AI/ML, Computer Vision, NLP, Data Science, efficient AI, and intelligent software systems**.
+Interested in **AI/ML, Computer Vision, NLP, Data Science, efficient AI, and building intelligent software products**.
 
 📧 **shashank.pai@iiitb.ac.in**  
 🔗 **[LinkedIn](https://linkedin.com/in/kvshashankpai)**  
