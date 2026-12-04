@@ -25,9 +25,6 @@ I'm particularly interested in **AI-powered products, intelligent agents, comput
 
 ## 💼 Experience
 
-### 🚀 Incoming Product Intern — Adobe
-**Summer 2027**
-
 ### 🔬 Summer Research Intern — Multi-Objective Optimization Lab, IIITB
 **May 2026 – Jul 2026**
 
