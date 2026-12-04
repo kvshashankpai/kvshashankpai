@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm K V Shashank Pai
+# Hi, I'm K V Shashank Pai
 
 ### AI/ML • Computer Vision • NLP • Data Science • Software Engineering
 
@@ -13,7 +13,7 @@ Building practical, intelligent systems — from **deep learning and model optim
 
 ---
 
-## 🧠 About Me
+## About Me
 
 I'm a **B.Tech student in Artificial Intelligence and Data Science at IIIT Bangalore**, interested in building useful products at the intersection of **AI, machine learning, software engineering, and data systems**.
 
@@ -23,16 +23,16 @@ I'm particularly interested in **AI-powered products, intelligent agents, comput
 
 ---
 
-## 💼 Experience
+## Experience
 
-### 🔬 Summer Research Intern — Multi-Objective Optimization Lab, IIITB
+### Summer Research Intern — Multi-Objective Optimization Lab, IIITB
 **May 2026 – Jul 2026**
 
 - Built a parallelized **Optuna-based hyperparameter optimization framework** across five key hyperparameters.
 - Improved **ShuffleNetV2 top-1 accuracy from 78.8% to 83.9%** on CIFAR benchmarks.
 - Applied **INT8 post-training quantization**, reducing model size by **65.4% (1.47 MB → 0.51 MB)** for resource-constrained deployment.
 
-### 📊 Data Analysis Project Associate — WSL, IIITB / NITI Aayog Project
+### Data Analysis Project Associate — WSL, IIITB / NITI Aayog Project
 **Jan 2026 – Apr 2026**
 
 - Developed Python, Pandas, and Selenium workflows for a large-scale agricultural dashboard.
@@ -41,7 +41,7 @@ I'm particularly interested in **AI-powered products, intelligent agents, comput
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -98,9 +98,9 @@ I'm particularly interested in **AI-powered products, intelligent agents, comput
 
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-## 🤖 [Brand AI-Readiness Audit](https://github.com/aithal007/ai_readness)
+## [Brand AI-Readiness Audit](https://github.com/aithal007/ai_readness)
 
 Co-developed as part of **PSTrio** for the Adobe University Hackathon. An AI-powered website auditing platform that uses modular agent skills to assess how effectively websites support AI discovery and visitor engagement.
 
@@ -114,7 +114,7 @@ Co-developed as part of **PSTrio** for the Adobe University Hackathon. An AI-pow
 
 ---
 
-## 🛰️ [NASA Web Server Log Analytics — NoSQL Final Project](https://github.com/kvshashankpai/NoSQL-Final-Project)
+## [NASA Web Server Log Analytics — NoSQL Final Project](https://github.com/kvshashankpai/NoSQL-Final-Project)
 
 A comparative ETL and reporting platform built around **3.46M+ NASA HTTP server log records** from July and August 1995. The project runs a common analytics workload across Hadoop MapReduce, Apache Pig, Hive, and MongoDB.
 
@@ -126,7 +126,7 @@ A comparative ETL and reporting platform built around **3.46M+ NASA HTTP server 
 
 ---
 
-## ⚙️ [ShuffleNetV2 Multi-Objective Optimization](https://github.com/kvshashankpai/ShuffleNet_Tuning)
+## [ShuffleNetV2 Multi-Objective Optimization](https://github.com/kvshashankpai/ShuffleNet_Tuning)
 
 A model-tuning workflow that explores the trade-offs between **classification accuracy, inference latency, and energy-related cost** when optimizing ShuffleNetV2 for resource-constrained execution.
 
@@ -138,7 +138,7 @@ A model-tuning workflow that explores the trade-offs between **classification ac
 
 ---
 
-## 🚦 [Traffic Violation Detection System](https://github.com/kvshashankpai/Traffic_Violation)
+## [Traffic Violation Detection System](https://github.com/kvshashankpai/Traffic_Violation)
 
 A computer-vision pipeline for detecting **six traffic-violation categories** using YOLO-based models, depth estimation, rider–vehicle association, and Indian-format automatic number-plate recognition.
 
@@ -150,7 +150,7 @@ A computer-vision pipeline for detecting **six traffic-violation categories** us
 
 ---
 
-## 👁️ [EyeExplore](https://github.com/kvshashankpai/EyeExplore)
+## [EyeExplore](https://github.com/kvshashankpai/EyeExplore)
 
 Interactive eye-tracking analytics platform for exploring gaze data through visual analytics and custom dataset workflows.
 
@@ -163,7 +163,7 @@ Interactive eye-tracking analytics platform for exploring gaze data through visu
 
 ---
 
-## 🌐 [English → Hindi Neural Machine Translation](https://github.com/kvshashankpai/TransformerEngHind)
+## [English → Hindi Neural Machine Translation](https://github.com/kvshashankpai/TransformerEngHind)
 
 A **59.4M-parameter Transformer encoder-decoder implemented from scratch in PyTorch** for English-to-Hindi translation.
 
@@ -175,7 +175,7 @@ A **59.4M-parameter Transformer encoder-decoder implemented from scratch in PyTo
 
 ---
 
-## 🔄 [Cross-Platform Synchronization Engine](https://github.com/kvshashankpai/Cross-Platform-Merging)
+## [Cross-Platform Synchronization Engine](https://github.com/kvshashankpai/Cross-Platform-Merging)
 
 A distributed data synchronization system connecting **MySQL, Apache Pig, and MongoDB** through a unified operation handler.
 
@@ -187,32 +187,32 @@ A distributed data synchronization system connecting **MySQL, Apache Pig, and Mo
 
 ---
 
-# 🔬 Research & Applied AI
+# Research & Applied AI
 
-### ⚙️ Efficient Deep Learning
+### Efficient Deep Learning
 Exploring **model optimization, multi-objective hyperparameter search, and quantization** to improve model performance under compute and deployment constraints.
 
-### 🛰️ Satellite / Remote-Sensing AI
+### Satellite / Remote-Sensing AI
 Working with **Sentinel-2 satellite imagery, remote sensing, and super-resolution mapping** workflows.
 
-### 🤖 Intelligent Applications
+### Intelligent Applications
 Interested in agentic systems and practical AI applications that connect model capabilities with usable software experiences.
 
 ---
 
-# 🏆 Achievements
+# Achievements
 
-- 🏆 **Top 50 — Adobe University Hackathon 2026**
-- 🇮🇳 **National Semi-Finalist — Flipkart GRiD 8.0 (2026)**
-- 🥇 **1st Place — Code & Conquer, IISc Bangalore**
-- 🇮🇳 **National Finalist — IRIS HackWise, IIM Indore**
-- 🏆 **Top 100 — Odoo × SNS Hackathon '26**
-- 📚 **Dean's Merit List — IIIT Bangalore**
-- 🇫🇷 **International Exchange Student — Aivancity Paris**
+- **Top 50 — Adobe University Hackathon 2026**
+- **National Semi-Finalist — Flipkart GRiD 8.0 (2026)**
+- **1st Place — Code & Conquer, IISc Bangalore**
+- **National Finalist — IRIS HackWise, IIM Indore**
+- **Top 100 — Odoo × SNS Hackathon '26**
+- **Dean's Merit List — IIIT Bangalore**
+- **International Exchange Student — Aivancity Paris**
 
 ---
 
-# 🎓 Education
+# Education
 
 **International Institute of Information Technology, Bangalore (IIIT-B)**  
 B.Tech in Artificial Intelligence and Data Science  
@@ -220,23 +220,23 @@ B.Tech in Artificial Intelligence and Data Science
 
 ---
 
-# 📚 Core Interests
+# Core Interests
 
 **Artificial Intelligence** · **Machine Learning** · **Computer Vision** · **NLP** · **Model Optimization** · **Data Science** · **Distributed Systems** · **AI-Powered Products**
 
 ---
 
-# 🌱 Currently Exploring
+# Currently Exploring
 
-🛰️ Geospatial & Satellite AI  
-🧠 Efficient Deep Learning  
-👁️ Advanced Computer Vision  
-🤖 Intelligent Agents  
-✨ Generative AI
+- Geospatial & Satellite AI
+- Efficient Deep Learning
+- Advanced Computer Vision
+- Intelligent Agents
+- Generative AI
 
 ---
 
-# 📊 GitHub
+# GitHub
 
 <div align="center">
 
@@ -248,18 +248,18 @@ B.Tech in Artificial Intelligence and Data Science
 
 ---
 
-# 🤝 Let's Connect
+# Let's Connect
 
 Interested in **AI/ML, Computer Vision, NLP, Data Science, efficient AI, and building intelligent software products**.
 
-📧 **shashank.pai@iiitb.ac.in**  
-🔗 **[LinkedIn](https://linkedin.com/in/kvshashankpai)**  
-💻 **[GitHub](https://github.com/kvshashankpai)**
+**Email:** shashank.pai@iiitb.ac.in  
+**LinkedIn:** [linkedin.com/in/kvshashankpai](https://linkedin.com/in/kvshashankpai)  
+**GitHub:** [github.com/kvshashankpai](https://github.com/kvshashankpai)
 
 ---
 
 <div align="center">
 
-### Build • Learn • Experiment • Improve 🚀
+### Build • Learn • Experiment • Improve
 
 </div>
